@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# nextjs
+.next/
+out/
+
+# logs
+*.log
+
+# env
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db

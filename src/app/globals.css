@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  /* EchoForge Color Matrix */
+  --color-void-charcoal: #0B0D12;
+  --color-machined-gray: #161922;
+  --color-electric-cobalt: #005AE2;
+  --color-plasma-cyan: #00F0FF;
+  --color-industrial-silver: #F8FAFC;
+  --color-metric-gray: #8B949E;
+
+  /* Force the SAME font everywhere */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-inter), system-ui, sans-serif; 
+}
+
+@layer base {
+  body {
+    @apply bg-void-charcoal text-industrial-silver antialiased;
+    /* Subtle background grain instead of heavy grid for a cleaner look */
+    background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
+
+/* Industrial Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0B0D12; }
+::-webkit-scrollbar-thumb { 
+  background: #161922; 
+  border: 1px solid #0B0D12; 
+}
+::-webkit-scrollbar-thumb:hover { background: #8B949E; }
